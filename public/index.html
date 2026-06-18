@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuditIA — Auditeur de sites web propulsé par l'IA</title>
+  <meta name="description" content="Colle une URL et obtiens un audit SEO, accessibilité, sécurité et performance, synthétisé par l'API Claude." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <div class="logo">Audit<span>IA</span></div>
+    <a href="https://github.com/LamaJoker" target="_blank" rel="noopener" class="nav-gh">GitHub ↗</a>
+  </nav>
+
+  <header class="hero">
+    <div class="badge" id="mode-badge">● chargement…</div>
+    <h1>Audite n'importe quel site <span>avec l'IA</span></h1>
+    <p>Vérifications techniques (SEO, accessibilité, sécurité, performance) + synthèse priorisée par l'API Claude.</p>
+
+    <form id="audit-form">
+      <input id="url-input" type="text" placeholder="exemple.com" autocomplete="off" spellcheck="false" />
+      <button type="submit" id="run-btn">Auditer →</button>
+    </form>
+    <div class="examples" id="examples"></div>
+  </header>
+
+  <main id="results" class="results" hidden></main>
+
+  <div id="error" class="error" hidden></div>
+
+  <footer>
+    Construit avec <span>♥</span> et l'API Claude — V.L. ·
+    <a href="https://github.com/LamaJoker" target="_blank" rel="noopener">LamaJoker</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

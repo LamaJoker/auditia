@@ -1,0 +1,19 @@
+{
+  "finition-royale.vercel.app": {
+    "summary": "Site vitrine très solide sur le plan technique : SEO complet (title, meta description, canonique, Open Graph et données structurées), en-têtes de sécurité bien configurés et temps de réponse rapide. Les quelques points restants sont mineurs et faciles à corriger pour viser un score parfait.",
+    "priorities": [
+      { "titre": "Ajouter une Content-Security-Policy", "impact": "moyen", "categorie": "security", "action": "Définir un en-tête CSP restrictif (via vercel.json ou les headers de l'hébergeur) pour limiter les sources de scripts et réduire le risque XSS." },
+      { "titre": "Compléter les attributs alt", "impact": "moyen", "categorie": "a11y", "action": "Vérifier que toutes les images décoratives et de contenu portent un attribut alt pertinent pour l'accessibilité et le SEO image." },
+      { "titre": "Surveiller le poids des images", "impact": "faible", "categorie": "perf", "action": "Le site sert déjà du WebP/AVIF ; garder un œil sur les images hero pour rester sous le seuil de chargement rapide sur mobile." }
+    ]
+  },
+  "example.com": {
+    "summary": "Page minimale de démonstration : la structure HTML de base est saine (title, lang) mais l'essentiel des bonnes pratiques SEO, d'accessibilité et de sécurité est absent. C'est un point de départ typique qui demande un travail de fond avant une mise en production réelle.",
+    "priorities": [
+      { "titre": "Ajouter une meta description", "impact": "élevé", "categorie": "seo", "action": "Rédiger une meta description de 120-155 caractères résumant la page pour améliorer le taux de clic dans les résultats de recherche." },
+      { "titre": "Mettre en place les en-têtes de sécurité", "impact": "élevé", "categorie": "security", "action": "Ajouter HSTS, X-Content-Type-Options, X-Frame-Options et une Content-Security-Policy au niveau du serveur." },
+      { "titre": "Ajouter les balises Open Graph", "impact": "moyen", "categorie": "seo", "action": "Définir og:title, og:description et og:image pour contrôler l'aperçu lors des partages sur les réseaux sociaux." },
+      { "titre": "Déclarer les données structurées", "impact": "faible", "categorie": "seo", "action": "Ajouter un bloc JSON-LD adapté au type de page (Organisation, Article…) pour enrichir l'affichage dans Google." }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+# Render Blueprint — déploiement en un clic d'AuditIA
+# Dashboard Render → New → Blueprint → connecter ce repo.
+#
+# Par défaut, DEMO_MODE=true → la synthèse IA n'est servie que pour les URLs
+# d'exemple (zéro coût). Les vérifications techniques tournent en live pour
+# n'importe quelle URL. Pour activer la synthèse IA réelle partout, mettre
+# DEMO_MODE=false et renseigner ANTHROPIC_API_KEY.
+
+services:
+  - type: web
+    name: auditia
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: node src/server.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DEMO_MODE
+        value: "true"
+      # Renseigner pour activer la synthèse IA réelle (et passer DEMO_MODE=false)
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: AI_MODEL
+        value: claude-opus-4-8
